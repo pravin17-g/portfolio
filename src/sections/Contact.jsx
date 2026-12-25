@@ -1,0 +1,1 @@
+export default function Contact() { return null; // TODO: implement Contact.\n}\n

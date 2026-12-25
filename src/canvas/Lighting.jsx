@@ -1,0 +1,1 @@
+export default function Lighting() { return null; // TODO: implement Lighting.\n}\n

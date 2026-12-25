@@ -1,0 +1,1 @@
+const skillsData = [];\nexport default skillsData;\n

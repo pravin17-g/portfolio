@@ -1,0 +1,1 @@
+const educationData = [];\nexport default educationData;\n

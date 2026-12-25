@@ -1,0 +1,1 @@
+const personalData = [];\nexport default personalData;\n

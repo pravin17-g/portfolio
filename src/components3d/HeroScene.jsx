@@ -1,0 +1,1 @@
+export default function HeroScene() { return null; // TODO: implement HeroScene.\n}\n

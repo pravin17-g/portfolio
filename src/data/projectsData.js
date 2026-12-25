@@ -1,0 +1,1 @@
+const projectsData = [];\nexport default projectsData;\n
